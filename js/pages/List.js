@@ -44,6 +44,7 @@ export default {
                 <div class="level" v-if="level || selected != null">
                     <h1>{{ level.name }}</h1>
                     <LevelAuthors :author="level.author" :creators="level.creators" :verifier="level.verifier"></LevelAuthors>
+                    <p v-if="level.description" class="type-body">{{ level.description }}</p>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <ul class="stats">
                         <li>
