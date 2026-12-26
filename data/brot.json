@@ -15,6 +15,12 @@
             "percent": 100,
             "fps": 60,
             "mobile": true
+        },
+        {
+            "user": "Kian5578",
+            "link": "https://youtu.be/quTtpC-MyaU",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
