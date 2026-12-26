@@ -9,5 +9,12 @@
     "percentToQualify": 100,
     "initial": "#11",
     "records": [
+        {
+            "user": "Kian5578",
+            "link": "https://youtu.be/86iVaPImeV4?is=lH2mKfTqThwgh7yB",
+            "percent": 100,
+            "fps": 60,
+            "mobile": true
+        }
     ]
 }
