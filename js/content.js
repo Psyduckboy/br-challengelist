@@ -1,3 +1,4 @@
+```js
 import { round, score } from './score.js';
 
 /**
@@ -46,7 +47,12 @@ export async function fetchEditors() {
     }
 }
 
-  packs.map(async (path, rank) => {
+export async function fetchPacks() {
+    const packsResult = await fetch(`${dir}/_packs.json`);
+    try {
+        const packs = await packsResult.json();
+        return await Promise.all(
+            packs.map(async (path, rank) => {
                 const packResult = await fetch(`${dir}/packs/${path}.json`);
                 try {
                     const pack = await packResult.json();
@@ -144,3 +150,4 @@ export async function fetchLeaderboard() {
     // Sort by total score
     return [res.sort((a, b) => b.total - a.total), errs];
 }
+```
