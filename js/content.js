@@ -65,7 +65,7 @@ export async function fetchPacks() {
             }),
         );
     } catch {
-        console.error(`Failed to load packs.`);
+        console.error('Failed to load packs.');
         return null;
     }
 }
