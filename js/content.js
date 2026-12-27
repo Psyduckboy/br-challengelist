@@ -147,4 +147,3 @@ export async function fetchLeaderboard() {
     return [res.sort((a, b) => b.total - a.total), errs];
 }
 ```
-console.log('BR CONTENT MODULE UPDATED');
