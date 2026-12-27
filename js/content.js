@@ -46,6 +46,28 @@ export async function fetchEditors() {
     }
 }
 
+  packs.map(async (path, rank) => {
+                const packResult = await fetch(`${dir}/packs/${path}.json`);
+                try {
+                    const pack = await packResult.json();
+                    return [
+                        {
+                            ...pack,
+                        },
+                        null,
+                    ];
+                } catch {
+                    console.error(`Failed to load pack #${rank + 1} ${path}.`);
+                    return [null, path];
+                }
+            }),
+        );
+    } catch {
+        console.error(`Failed to load packs.`);
+        return null;
+    }
+}
+
 export async function fetchLeaderboard() {
     const list = await fetchList();
 
