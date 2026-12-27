@@ -2,6 +2,7 @@
 import { round, score } from './score.js';
 
 const dir = '/data';
+
 export async function fetchList() {
   const listResult = await fetch('/data/_list.json');
     try {
