@@ -49,7 +49,7 @@ export async function fetchPacks() {
         const packs = await packsResult.json();
         return await Promise.all(
             packs.map(async (path, rank) => {
-                const packResult = await fetch(`${dir}/packs/${path}.json`);
+                const packResult = await fetch(dir + '/packs/' + path + '.json');
                 try {
                     const pack = await packResult.json();
                     return [
