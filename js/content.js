@@ -59,7 +59,7 @@ export async function fetchPacks() {
                         null,
                     ];
                 } catch {
-                    console.error(`Failed to load pack #${rank + 1} ${path}.`);
+                    console.error('Failed to load pack #' + (rank + 1) + ' ' + path + '.');
                     return [null, path];
                 }
             }),
