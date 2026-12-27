@@ -44,7 +44,7 @@ export async function fetchEditors() {
 }
 
 export async function fetchPacks() {
-    const packsResult = await fetch(`${dir}/_packs.json`);
+    const packsResult = await fetch(dir + '/_packs.json');
     try {
         const packs = await packsResult.json();
         return await Promise.all(
