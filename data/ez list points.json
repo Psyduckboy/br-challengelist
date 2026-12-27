@@ -9,5 +9,11 @@
     "percentToQualify": 100,
     "initial": "#8",
     "records": [
+        {
+            "user": "Kian5578",
+            "link": "https://youtu.be/Op-Qn43yX0k",
+            "percent": 100,
+            "hz": 30
+        }
     ]
 }
