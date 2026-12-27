@@ -1,4 +1,3 @@
-```js
 import { round, score } from './score.js';
 
 const dir = '/data';
