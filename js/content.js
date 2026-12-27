@@ -28,7 +28,7 @@ export async function fetchList() {
             }),
         );
     } catch {
-        console.error(`Failed to load list.`);
+        console.error('Failed to load list.');
         return null;
     }
 }
