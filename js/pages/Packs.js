@@ -68,8 +68,8 @@ export default {
                             <p>{{ level.id }}</p>
                         </li>
                         <li>
-                            <div class="type-title-sm">Method</div>
-                            <p>{{ level.enjoyment || 'None (0)' }}</p>
+                            <div class="type-title-sm">Initial Placement</div>
+                            <p>{{ level.initial || 'N/A' }}</p>
                         </li>
                     </ul>
                     <h2>Records</h2>
