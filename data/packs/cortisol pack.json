@@ -1,5 +1,5 @@
 {
     "name": "Cortisol Pack",
-    "levels": ["no cortisol stage"],
+    "levels": ["no cortisol stage, negative cortisol"],
     "color": "#008000"
 }
